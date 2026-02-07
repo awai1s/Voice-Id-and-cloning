@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+models/
+artifacts/
+data/processed/
+.env

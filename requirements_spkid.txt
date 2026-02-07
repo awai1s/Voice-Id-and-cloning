@@ -1,0 +1,12 @@
+numpy>=1.26,<2.0
+scipy
+tqdm
+python-dotenv
+soundfile
+librosa
+pydub
+
+torch
+torchaudio
+speechbrain
+huggingface_hub<1.0

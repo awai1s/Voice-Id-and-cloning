@@ -1,0 +1,7 @@
+{
+  "query": "..\\data\\raw\\queries\\query_001.ogg",
+  "best_id": "speaker_001",
+  "best_score": 0.7342748045921326,
+  "threshold": 0.48141489923000336,
+  "final_id": "speaker_001"
+}
